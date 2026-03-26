@@ -3,23 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sei Enam Seafood Batam Centre</title>
+<title>Aroma Italia</title>
 
 <style>
-body {
+* {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #111;
-  color: white;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
 }
 
+body {
+  background: #fafafa;
+}
+
+/* HERO */
 header {
-  background: url('https://i.imgur.com/5fR8XwB.jpg') center/cover;
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=1200') center/cover;
   height: 90vh;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  color: white;
   text-align: center;
 }
 
@@ -28,45 +33,69 @@ header h1 {
 }
 
 .btn {
-  background: #ff3c3c;
-  padding: 12px 20px;
+  background: #c0392b;
   color: white;
+  padding: 12px 25px;
   text-decoration: none;
   border-radius: 5px;
+  display: inline-block;
+  margin-top: 10px;
 }
 
-.section {
-  padding: 40px;
+/* SECTION */
+section {
+  padding: 60px 20px;
+  text-align: center;
 }
 
-.menu-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+/* MENU */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 20px;
 }
 
 .card {
-  background: #222;
-  padding: 15px;
-  border-radius: 10px;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
-  gap: 15px;
-}
-
-.gallery img {
-  width: 100%;
-  border-radius: 10px;
-}
-
-.review {
-  background: #222;
+  background: white;
   padding: 20px;
-  margin-bottom: 10px;
+  width: 260px;
   border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* GALLERY */
+.gallery img {
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* INFO */
+.info {
+  background: #f4f4f4;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+img {
+  max-width: 100%;
+  height: auto;
 }
 </style>
 </head>
@@ -74,54 +103,69 @@ header h1 {
 <body>
 
 <header>
-  <h1>Sei Enam Seafood</h1>
-  <p>⭐ 4.3 dari 800+ ulasan</p>
-  <a class="btn" href="https://wa.me/6281372727272">Pesan via WhatsApp</a>
+  <div>
+    <h1>Aroma Italia</h1>
+    <p>⭐ 4.7 (1.477) · Italian Restaurant</p>
+    <a href="https://wa.me/6281229119007" class="btn">Reservasi</a>
+  </div>
 </header>
 
-<div class="section">
-  <h2>Menu Favorit</h2>
-  <div class="menu-grid">
-    <div class="card">🦀 Kepiting Saus Sei Enam</div>
-    <div class="card">🦐 Udang Telur Asin</div>
-    <div class="card">🦑 Cumi Goreng Tepung</div>
-    <div class="card">🐟 Ikan Asam Pedas</div>
-  </div>
-</div>
+<section>
+  <h2>Tentang Kami</h2>
+  <p>
+    Aroma Italia menghadirkan pengalaman kuliner Italia autentik dengan suasana cozy, romantis, dan trendi.
+    Pizza thin crust dengan keju melimpah, pasta lembut, serta dessert premium.
+  </p>
+</section>
 
-<div class="section">
+<section>
+  <h2>Menu Favorit</h2>
+  <div class="menu">
+    <div class="card"><h3>🍕 Meat Lover</h3><p>Topping melimpah</p></div>
+    <div class="card"><h3>🧀 Cheese Pizza</h3><p>Keju lumer</p></div>
+    <div class="card"><h3>🍝 Pasta</h3><p>Lembut & creamy</p></div>
+    <div class="card"><h3>🍰 Dessert</h3><p>Manis & fresh</p></div>
+  </div>
+</section>
+
+<section>
   <h2>Galeri</h2>
-  <div class="gallery">
+  <div class="menu gallery">
     <img src="https://i.imgur.com/5fR8XwB.jpg">
     <img src="https://i.imgur.com/jR6p7Yk.jpg">
     <img src="https://i.imgur.com/8JZyK0L.jpg">
     <img src="https://i.imgur.com/4Kp9XcT.jpg">
   </div>
-</div>
+</section>
 
-<div class="section">
-  <h2>Ulasan Pelanggan</h2>
+<section>
+  <h2>Fasilitas</h2>
+  <p>
+    ✅ Dine-in, Takeaway, Delivery<br>
+    ✅ Outdoor seating<br>
+    ✅ Cozy, romantis & nyaman<br>
+    ✅ Cocok untuk keluarga & mahasiswa<br>
+    ✅ Pembayaran cashless
+  </p>
+</section>
 
-  <div class="review">
-    ⭐⭐⭐⭐⭐ Seafood terenak di Batam! Worth it banget.
+<section>
+  <h2>Informasi</h2>
+  <div class="info">
+    <p><b>📍 Alamat:</b><br>Jl. Kaliurang No.5, Sleman, Yogyakarta</p>
+    <p><b>🕒 Jam Buka:</b><br>10.30 - 22.00</p>
+    <p><b>📞 Telp:</b><br>0812-2911-9007</p>
   </div>
+</section>
 
-  <div class="review">
-    ⭐⭐⭐⭐⭐ Bersih, pelayanan bagus, kepitingnya 🔥
-  </div>
+<section>
+  <h2>Reservasi</h2>
+  <a href="https://wa.me/6281229119007" class="btn">Chat WhatsApp</a>
+</section>
 
-  <div class="review">
-    ⭐⭐⭐⭐⭐ Makanan sedap, pelayanan oke.
-  </div>
-
-</div>
-
-<div class="section">
-  <h2>Info Resto</h2>
-  <p>📍 Batam Centre</p>
-  <p>⏰ 10.00 - 21.00</p>
-  <p>📞 081372727272</p>
-</div>
+<footer>
+  <p>© 2026 Aroma Italia</p>
+</footer>
 
 </body>
 </html>
