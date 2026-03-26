@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -6,20 +7,14 @@
 <title>Aroma Italia</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Segoe UI', sans-serif;
-}
-
 body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
   background: #fafafa;
 }
 
-/* HERO */
 header {
-  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=1200') center/cover;
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover;
   height: 90vh;
   display: flex;
   align-items: center;
@@ -28,9 +23,7 @@ header {
   text-align: center;
 }
 
-header h1 {
-  font-size: 50px;
-}
+header h1 { font-size: 55px; margin: 0; }
 
 .btn {
   background: #c0392b;
@@ -38,17 +31,13 @@ header h1 {
   padding: 12px 25px;
   text-decoration: none;
   border-radius: 5px;
-  display: inline-block;
-  margin-top: 10px;
 }
 
-/* SECTION */
 section {
-  padding: 60px 20px;
+  padding: 50px 20px;
   text-align: center;
 }
 
-/* MENU */
 .menu {
   display: flex;
   flex-wrap: wrap;
@@ -59,43 +48,25 @@ section {
 .card {
   background: white;
   padding: 20px;
-  width: 260px;
+  width: 280px;
   border-radius: 10px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-/* GALLERY */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
 .gallery img {
-  width: 250px;
+  width: 280px;
   border-radius: 10px;
-  transition: 0.3s;
 }
 
-.gallery img:hover {
-  transform: scale(1.05);
-}
-
-/* INFO */
-.info {
-  background: #f4f4f4;
-  padding: 30px;
-  border-radius: 10px;
-  max-width: 600px;
-  margin: auto;
-}
-
-/* FOOTER */
 footer {
   background: #222;
   color: white;
   padding: 20px;
-  text-align: center;
-}
-
-/* RESPONSIVE */
-img {
-  max-width: 100%;
-  height: auto;
 }
 </style>
 </head>
@@ -105,56 +76,70 @@ img {
 <header>
   <div>
     <h1>Aroma Italia</h1>
-    <p>⭐ 4.7 (1.477) · Italian Restaurant</p>
-    <a href="https://wa.me/6281229119007" class="btn">Reservasi</a>
+    <p>Authentic Italian Restaurant 🍝</p>
+    <p>⭐ 4.7 (1.477) · $$</p>
+    <a href="https://wa.me/6281229119007" class="btn">Reservasi Sekarang</a>
   </div>
 </header>
 
 <section>
-  <h2>Tentang Kami</h2>
-  <p>
-    Aroma Italia menghadirkan pengalaman kuliner Italia autentik dengan suasana cozy, romantis, dan trendi.
-    Pizza thin crust dengan keju melimpah, pasta lembut, serta dessert premium.
-  </p>
-</section>
-
-<section>
-  <h2>Menu Favorit</h2>
+  <h2>Menu Unggulan</h2>
   <div class="menu">
-    <div class="card"><h3>🍕 Meat Lover</h3><p>Topping melimpah</p></div>
-    <div class="card"><h3>🧀 Cheese Pizza</h3><p>Keju lumer</p></div>
-    <div class="card"><h3>🍝 Pasta</h3><p>Lembut & creamy</p></div>
-    <div class="card"><h3>🍰 Dessert</h3><p>Manis & fresh</p></div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/jR6p7Yk.jpg">
+      <h3>🍕 Meat Lover Pizza</h3>
+      <p>Pizza dengan topping daging melimpah</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/5fR8XwB.jpg">
+      <h3>🧀 Cheese Pizza</h3>
+      <p>Keju lumer premium</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/8JZyK0L.jpg">
+      <h3>🍝 Pasta Special</h3>
+      <p>Pasta autentik khas Italia</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/4Kp9XcT.jpg">
+      <h3>🍰 Dessert</h3>
+      <p>Manis & premium dessert</p>
+    </div>
+
   </div>
 </section>
 
 <section>
-  <h2>Galeri</h2>
+  <h2>Menu & Harga</h2>
+  <p><b>Side Dishes</b></p>
+  <p>Potato Wedges - 40K</p>
+  <p>French Fries - 40K</p>
+  <p>Grilled Veggies - 65K</p>
+  <p>Mashed Potato - 50K</p>
+
+  <br>
+
+  <p><b>Pizza & Pasta</b></p>
+  <p>Spaghetti Aglio Olio - 80K</p>
+  <p>Risotto Black Truffle - 70K</p>
+  <p>Fettuccine Black Truffle - 70K</p>
+  <p>Pizza Burrata Salmone - 125K</p>
+  <p>Spaghetti Mediterranea - 70K</p>
+</section>
+
+<section>
+  <h2>Galeri Restoran & Makanan</h2>
   <div class="menu gallery">
-    <img src="https://i.imgur.com/5fR8XwB.jpg">
+
     <img src="https://i.imgur.com/jR6p7Yk.jpg">
+    <img src="https://i.imgur.com/5fR8XwB.jpg">
     <img src="https://i.imgur.com/8JZyK0L.jpg">
     <img src="https://i.imgur.com/4Kp9XcT.jpg">
-  </div>
-</section>
 
-<section>
-  <h2>Fasilitas</h2>
-  <p>
-    ✅ Dine-in, Takeaway, Delivery<br>
-    ✅ Outdoor seating<br>
-    ✅ Cozy, romantis & nyaman<br>
-    ✅ Cocok untuk keluarga & mahasiswa<br>
-    ✅ Pembayaran cashless
-  </p>
-</section>
-
-<section>
-  <h2>Informasi</h2>
-  <div class="info">
-    <p><b>📍 Alamat:</b><br>Jl. Kaliurang No.5, Sleman, Yogyakarta</p>
-    <p><b>🕒 Jam Buka:</b><br>10.30 - 22.00</p>
-    <p><b>📞 Telp:</b><br>0812-2911-9007</p>
   </div>
 </section>
 
